@@ -1,0 +1,34 @@
+{
+  "title": "Actividades",
+  "date": "30/10/25",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "Asociaciones.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 10,
+  "totalSize": 788612,
+  "files": [
+    "Asociaciones.jclic",
+    "Asociaciones.jclic.js",
+    "adventure-time-landscape-w16bmvx4fw9kxfbw-resized.jpg",
+    "boton_1_.png",
+    "boton_2_.png",
+    "c__users_nicol_onedrive_escritorio_2025-2_diseno_de_material_interactivo_imagenes_utilizadas_asociacion_jake_bailando.gif",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "jake_bailando.gif",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}

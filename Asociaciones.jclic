@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="Asociaciones" version="0.1.3">
+ <settings>
+  <title>Actividades</title>
+  <revision description="created" date="10/30/25" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="Todas_2" delay="2" navButtons="back">
+   <jump tag="Menu Suma" id="forward" />
+   <jump tag="Menu Suma" id="back" />
+  </item>
+ </sequence>
+ <activities>
+  <activity class="@associations.SimpleAssociation" name="Todas_2" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Segoe Print" size="26" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>¡Conecta con la pareja correspondiente!</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Segoe Print" size="26" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>¡Felicidaes, lo lograste!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0x3333FF">
+     <image name="adventure-time-landscape-w16bmvx4fw9kxfbw-resized.jpg" tiled="true" />
+     <counters time="true" actions="true" score="false" />
+    </container>
+    <window bgColor="0x3333FF" transparent="true" border="false" />
+    <skin file="@blue.xml" />
+   </settings>
+   <automation class="@arith.Arith">
+    <operand from="x" to="50" id="A" />
+    <operand from="x" to="50" id="B" />
+    <operations plus="true" minus="false" multiply="false" divide="false" />
+    <unknown result="true" first="false" last="false" operand="false" inverse="false" />
+    <result from="x" to="9999" duplicates="false" />
+   </automation>
+   <cells rows="5" cols="1" cellWidth="500.0" cellHeight="200.0" border="false" id="primary">
+    <style>
+     <font family="Ravie" size="48" bold="true" />
+     <color foreground="0x0000CC" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="5" />
+    <cell image="Boton 1_.png">
+     <style transparent="true">
+      <font family="Ravie" size="36" bold="true" />
+     </style>
+    </cell>
+    <cell image="Boton 1_.png">
+     <style transparent="true">
+      <font family="Ravie" size="36" bold="true" />
+     </style>
+    </cell>
+    <cell image="Boton 1_.png">
+     <style transparent="true">
+      <font family="Ravie" size="36" bold="true" />
+     </style>
+    </cell>
+    <cell image="Boton 1_.png">
+     <style transparent="true">
+      <font family="Ravie" size="36" bold="true" />
+     </style>
+    </cell>
+    <cell image="Boton 1_.png">
+     <style transparent="true">
+      <font family="Ravie" size="36" bold="true" />
+     </style>
+    </cell>
+   </cells>
+   <cells rows="5" cols="1" cellWidth="300.0" cellHeight="200.0" border="false" id="secondary">
+    <style transparent="true">
+     <font family="Ravie" size="48" bold="true" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="5" />
+    <cell image="Boton 2_.png">
+     <style transparent="true">
+      <font family="Ravie" size="48" bold="true" />
+     </style>
+    </cell>
+    <cell image="Boton 2_.png" />
+    <cell image="Boton 2_.png" />
+    <cell image="Boton 2_.png" />
+    <cell image="Boton 2_.png" />
+   </cells>
+   <cells rows="5" cols="1" cellWidth="50.0" cellHeight="30.0" border="true" id="solvedPrimary">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="5" />
+    <cell image="C:/Users/nicol/OneDrive/Escritorio/2025-2/Diseño de material interactivo/Imagenes utilizadas/Asociacion/Jake bailando.gif">
+     <style transparent="true">
+      <font family="Ravie" size="48" bold="true" />
+     </style>
+    </cell>
+    <cell image="Jake bailando.gif" />
+    <cell image="Jake bailando.gif" />
+    <cell image="Jake bailando.gif" />
+    <cell image="Jake bailando.gif" />
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="C:/Users/nicol/OneDrive/Escritorio/2025-2/Diseño de material interactivo/Imagenes utilizadas/Asociacion/Jake bailando.gif" file="c__users_nicol_onedrive_escritorio_2025-2_diseno_de_material_interactivo_imagenes_utilizadas_asociacion_jake_bailando.gif" animated="true" />
+  <media name="Jake bailando.gif" file="jake_bailando.gif" animated="true" />
+  <media name="adventure-time-landscape-w16bmvx4fw9kxfbw-resized.jpg" file="adventure-time-landscape-w16bmvx4fw9kxfbw-resized.jpg" />
+  <media name="Boton 1_.png" file="boton_1_.png" />
+  <media name="Boton 2_.png" file="boton_2_.png" />
+ </mediaBag>
+</JClicProject>
+
